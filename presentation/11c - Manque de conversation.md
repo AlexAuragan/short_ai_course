@@ -1,0 +1,1 @@
+# Manque de conversation, l'IA fait tout pour arriver à son objectif, à part s'arrêter et poser des questions / échanger avec l'utilisateur. (Si tu demande à une IA de construire un pont, elle ne va pas te demander en quel matériaux tu le veux, même si tu as des besoins spécifiques.)

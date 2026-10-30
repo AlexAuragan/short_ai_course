@@ -1,0 +1,247 @@
+{
+  "main": {
+    "id": "9149b917db368c0d",
+    "type": "split",
+    "children": [
+      {
+        "id": "76a2677d9c980382",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4bd31155b1965be7",
+            "type": "leaf",
+            "state": {
+              "type": "reveal-preview-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Slide Preview"
+            }
+          },
+          {
+            "id": "539512ba11e6139e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "presentation/10b - Vitesse de lecture et d'écriture.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "10b - Vitesse de lecture et d'écriture"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7e306c29edd10d5f",
+    "type": "split",
+    "children": [
+      {
+        "id": "2b856ae191f87b78",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6828d85ce5fbd2fa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "39a894de94dc55bc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "bf1e2a37c276aa32",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 503.4140625
+  },
+  "right": {
+    "id": "cc134d22c4b970df",
+    "type": "split",
+    "children": [
+      {
+        "id": "14c043d8ab59147a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f8fdad6b5d8f44c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "8f7970b20d540ccc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "slides.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "bee6140ed6dc2ee6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "518de5340ea14974",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d53d2f4c329cebdd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "presentation/presentation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-advanced-slides:Show Slide Preview": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "539512ba11e6139e",
+  "lastOpenFiles": [
+    "presentation/10a - Vaste connaissances encyclopédique et scolaire.md",
+    "presentation/10b - Vitesse de lecture et d'écriture.md",
+    "presentation/10 - II. En quoi l'IA est forte.md",
+    "presentation/09 - I. Pourquoi tout le monde en parle.md",
+    "presentation/11a - Style de réponse grandement dicté par le finetuning.md",
+    "presentation/11b - Remise en contexte de ses actions.md",
+    "presentation/11c - Manque de conversation.md",
+    "presentation/07g - Contexte, contexte, contexte.md",
+    "presentation/11 - III. Dans quoi l'IA galère.md",
+    "presentation/08 - Partie 2 - L'IA au travail.md",
+    "presentation/07c - L'autorégression et ses limites.md",
+    "presentation/11c - Parfois, le scolaire n'est pas adapté pour le projet.md",
+    "presentation/12a - Produits de moins bonne qualité.md",
+    "presentation/presentation.md",
+    "07b - Garbage in - garbage out.md",
+    "presentation/09a - Les figure de l'IA ont tous un intérêt financier.md",
+    "presentation/07e - Le texte et ses limites.md",
+    "presentation/07d - La tokénisation et ses limites.md",
+    "presentation/06 - II. Entrainement, fine-tuning et tour par tour.md",
+    "presentation/07 - III. Les limites spécifiques à l'approche par apprentissage.md",
+    "presentation/05e-0 - OPTIONNEL - transformer version ultra vulga.md",
+    "presentation/05e-1 - OPTIONNEL - transformer version ultra vulga.md",
+    "presentation/05d-1 - Exemple de RN avec un classifieur simple chat-chien.md",
+    "presentation/05d-3 - Exemple de RN avec un classifieur simple chat-chien.md",
+    "presentation/05e-2 - OPTIONNEL - transformer version ultra vulga.md",
+    "files/part 1/tokenization.png",
+    "files/part 1/Screenshot_21-Oct_01-08-12_48404.png",
+    "files/part 1/Screenshot_21-Oct_01-04-56_26249.png",
+    "presentation/07b - L'amplifications des préjugés par les LLM.md",
+    "files/part 1/random_number.png",
+    "files/part 1/Screenshot_21-Oct_00-46-10_78846.png",
+    "files/part 1/transformer-schema.svg",
+    "files/part 1/transformer-schema-compact.svg",
+    "files/part 1/transformer-qkv.svg",
+    "files/part 1/transformer-causal-il.svg",
+    "files/part 1/cat_2.png",
+    "files/part 1",
+    "files",
+    "Untitled.base",
+    "presentation",
+    "Untitled.canvas"
+  ]
+}

@@ -1,0 +1,1 @@
+# Ce que l'IA produit est rarement ce qui fait la valeur d'un produit. (ex le software, ce qui fait la valeur d'un software c'est pas le code, c'est l'ux, la com qui est faite dessus, les graphismes, etc?)
