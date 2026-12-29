@@ -1,1 +1,5 @@
-# Ce que l'IA produit est rarement ce qui fait la valeur d'un produit. (ex le software, ce qui fait la valeur d'un software c'est pas le code, c'est l'ux, la com qui est faite dessus, les graphismes, etc?)
+# Ce que l'IA produit est rarement ce qui fait la valeur d'un produit
+
+- Un logiciel, ce n'est pas le code qui fait sa valeur : c'est l'UX, la com' faite autour, les graphismes...
+- L'IA génère du contenu, pas (encore) ce qui rend un produit désirable
+- Corollaire : améliorer la production ne suffit pas à améliorer le produit fini

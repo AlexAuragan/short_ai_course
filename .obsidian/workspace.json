@@ -8,7 +8,42 @@
         "type": "tabs",
         "children": [
           {
-            "id": "4bd31155b1965be7",
+            "id": "539512ba11e6139e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "presentation/presentation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "presentation"
+            }
+          },
+          {
+            "id": "1ec2e270c1e1e045",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "presentation/presentation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "presentation"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "465a9767a9b9368d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89b46cbb2b87a9ee",
             "type": "leaf",
             "state": {
               "type": "reveal-preview-view",
@@ -16,23 +51,8 @@
               "icon": "lucide-file",
               "title": "Slide Preview"
             }
-          },
-          {
-            "id": "539512ba11e6139e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "presentation/10b - Vitesse de lecture et d'écriture.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "10b - Vitesse de lecture et d'écriture"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -94,7 +114,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 503.4140625
+    "width": 200.4921875
   },
   "right": {
     "id": "cc134d22c4b970df",
@@ -200,44 +220,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "539512ba11e6139e",
+  "active": "89b46cbb2b87a9ee",
   "lastOpenFiles": [
-    "presentation/10a - Vaste connaissances encyclopédique et scolaire.md",
-    "presentation/10b - Vitesse de lecture et d'écriture.md",
-    "presentation/10 - II. En quoi l'IA est forte.md",
-    "presentation/09 - I. Pourquoi tout le monde en parle.md",
-    "presentation/11a - Style de réponse grandement dicté par le finetuning.md",
+    "presentation/07f - Contexte, contexte, contexte.md",
+    "presentation/13b - Pas de grosse disruption dans le software.md",
+    "presentation/13a - Ce que l'IA produit est rarement ce qui fait la valeur.md",
+    "presentation/13c - L'IA semble plus intéresser le producteur que le consommateur.md",
+    "presentation/05a - Diagramme montrant la nomenclature.md",
+    "presentation/05 - I. IA, Machine learning et réseaux de neurones.md",
+    "presentation/10a - Vastes connaissances encyclopédiques et scolaires.md",
+    "presentation/07d - La tokenisation et ses limites.md",
+    "presentation/06 - II. Entraînement, fine-tuning et tour par tour.md",
+    "presentation/07b - L'amplification des préjugés par les LLM.md",
+    "presentation/05e-2 - OPTIONNEL - transformer version ultra vulgarisée.md",
+    "presentation/05e-1 - OPTIONNEL - transformer version ultra vulgarisée.md",
+    "presentation/05e-0 - OPTIONNEL - transformer version ultra vulgarisée.md",
+    "presentation/11a - Style de réponse grandement dicté par le fine-tuning.md",
+    "presentation/12b - Dette technique et perte de la maîtrise des projets.md",
+    "presentation/12e - Tiers responsable.md",
     "presentation/11b - Remise en contexte de ses actions.md",
-    "presentation/11c - Manque de conversation.md",
-    "presentation/07g - Contexte, contexte, contexte.md",
-    "presentation/11 - III. Dans quoi l'IA galère.md",
-    "presentation/08 - Partie 2 - L'IA au travail.md",
-    "presentation/07c - L'autorégression et ses limites.md",
-    "presentation/11c - Parfois, le scolaire n'est pas adapté pour le projet.md",
-    "presentation/12a - Produits de moins bonne qualité.md",
     "presentation/presentation.md",
-    "07b - Garbage in - garbage out.md",
-    "presentation/09a - Les figure de l'IA ont tous un intérêt financier.md",
+    "presentation/12e - Tier responsable.md",
+    "presentation/12d - Diminution des capacités cognitives.md",
     "presentation/07e - Le texte et ses limites.md",
-    "presentation/07d - La tokénisation et ses limites.md",
-    "presentation/06 - II. Entrainement, fine-tuning et tour par tour.md",
-    "presentation/07 - III. Les limites spécifiques à l'approche par apprentissage.md",
-    "presentation/05e-0 - OPTIONNEL - transformer version ultra vulga.md",
-    "presentation/05e-1 - OPTIONNEL - transformer version ultra vulga.md",
-    "presentation/05d-1 - Exemple de RN avec un classifieur simple chat-chien.md",
-    "presentation/05d-3 - Exemple de RN avec un classifieur simple chat-chien.md",
-    "presentation/05e-2 - OPTIONNEL - transformer version ultra vulga.md",
+    "files/part 2/homework_vs_exam.jpg",
+    "presentation/13 - V. Est-ce que l'IA va vraiment changer la face du monde.md",
+    "presentation/13a - Pas de grosse disruption dans le software.md",
+    "presentation/13b - L'IA semble plus intéressé le producteur que consommateur.md",
+    "files/part 2/ai_rating.png",
+    "presentation/12c - Prises de décisions par l'IA.md",
+    "files/part 2/delete_database.png",
+    "files/part 2/Screenshot_30-Oct_23-16-01_74011.png",
+    "presentation/12b - Dette technique et perte de la maitrise des projets.md",
+    "files/part 2/ai_caca.jpeg",
     "files/part 1/tokenization.png",
     "files/part 1/Screenshot_21-Oct_01-08-12_48404.png",
     "files/part 1/Screenshot_21-Oct_01-04-56_26249.png",
-    "presentation/07b - L'amplifications des préjugés par les LLM.md",
     "files/part 1/random_number.png",
     "files/part 1/Screenshot_21-Oct_00-46-10_78846.png",
-    "files/part 1/transformer-schema.svg",
-    "files/part 1/transformer-schema-compact.svg",
-    "files/part 1/transformer-qkv.svg",
-    "files/part 1/transformer-causal-il.svg",
-    "files/part 1/cat_2.png",
     "files/part 1",
     "files",
     "Untitled.base",

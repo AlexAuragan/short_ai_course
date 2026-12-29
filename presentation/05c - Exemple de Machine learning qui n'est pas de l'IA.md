@@ -5,10 +5,10 @@
 ::: block
 ```mermaid
 flowchart TD
-    A["1 000 Models"] --> B["Compare Performance"]
-    B --> C["Select Top 10"]
-    C --> D["Generate 1 000 Copies"]
-    D -->|Next generation| A
+    A["1 000 modèles"] --> B["Comparer les performances"]
+    B --> C["Sélectionner le top 10"]
+    C --> D["Générer 1 000 copies"]
+    D -->|Génération suivante| A
 
     style A fill:#123047,stroke:#22d3ee,color:#ffffff
     style B fill:#1c2444,stroke:#818cf8,color:#ffffff

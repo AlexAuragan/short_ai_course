@@ -1,1 +1,6 @@
-# L'IA est 1000x plus forte que ce qu'elle était il y a quelques années et on n'a toujours pas vu de grosse disruption dans le domaine du software, qui est pourtant le domaine le plus visé par les IA. (on a vu l'adoption de l'IA, mais pas une augmentation du nombre d'app *utiles* ou de qualité/ performances de grosses app déjà existantes). Cela dit on voir une augmentation du nombre de projets perso / faits maison. L'IA est très forte pour faire des mini-apps sur mesure, mais pas pour faire un photoshop.
+# Pas de grosse disruption dans le software
+
+Historiquement, l'IA n'a pas réellement changé la face du monde, on en parle, mais:
+* Pas de bouleversement côté produit
+* Les entreprises réembauchent les devs qu'elles virent ([AI Layoff reversal](https://programs.com/resources/ai-job-cut-reversals/))
+* Augmentation du nombre de projets open-source, mais également [abandonware](https://dev.to/rockandnull/the-rise-of-abandonware-4fmn)

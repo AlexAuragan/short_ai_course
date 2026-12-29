@@ -19,11 +19,11 @@ enableLinks: true
 
 ---
 
-![[05 - I. IA, Machine learning et réseaux de neurone]]
+![[05 - I. IA, Machine learning et réseaux de neurones]]
 
 ---
 
-![[05a - Diagrame montrant la nommenclature]]
+![[05a - Diagramme montrant la nomenclature]]
 
 ---
 
@@ -51,17 +51,19 @@ enableLinks: true
 
 ---
 
-![[05e-0 - OPTIONNEL - transformer version ultra vulga]]
+![[05e-0 - OPTIONNEL - transformer version ultra vulgarisée]]
 
 ---
 
-![[05e-1 - OPTIONNEL - transformer version ultra vulga]]
+![[05e-1 - OPTIONNEL - transformer version ultra vulgarisée]]
 
 ---
-![[05e-2 - OPTIONNEL - transformer version ultra vulga]]
+
+![[05e-2 - OPTIONNEL - transformer version ultra vulgarisée]]
 
 ---
-![[06 - II. Entrainement, fine-tuning et tour par tour]]
+
+![[06 - II. Entraînement, fine-tuning et tour par tour]]
 
 ---
 
@@ -73,7 +75,7 @@ enableLinks: true
 
 ---
 
-![[07b - L'amplifications des préjugés par les LLM]]
+![[07b - L'amplification des préjugés par les LLM]]
 
 ---
 
@@ -81,7 +83,7 @@ enableLinks: true
 
 ---
 
-![[07d - La tokénisation et ses limites]]
+![[07d - La tokenisation et ses limites]]
 
 ---
 
@@ -89,7 +91,7 @@ enableLinks: true
 
 ---
 
-![[07g - Contexte, contexte, contexte]]
+![[07f - Contexte, contexte, contexte]]
 
 ---
 
@@ -105,7 +107,7 @@ enableLinks: true
 
 ---
 
-![[10a - Vaste connaissances encyclopédique et scolaire]]
+![[10a - Vastes connaissances encyclopédiques et scolaires]]
 
 ---
 
@@ -117,7 +119,7 @@ enableLinks: true
 
 ---
 
-![[11a - Style de réponse grandement dicté par le finetuning]]
+![[11a - Style de réponse grandement dicté par le fine-tuning]]
 
 ---
 
@@ -137,7 +139,7 @@ enableLinks: true
 
 ---
 
-![[12b - Dette technique et perte de la maitrise des projets]]
+![[12b - Dette technique et perte de la maîtrise des projets]]
 
 ---
 
@@ -146,6 +148,10 @@ enableLinks: true
 ---
 
 ![[12d - Diminution des capacités cognitives]]
+
+---
+
+![[12e - Tiers responsable]]
 
 ---
 
@@ -161,4 +167,4 @@ enableLinks: true
 
 ---
 
-![[13c - L'IA semble plus intéressé le producteur que consommateur]]
+![[13c - L'IA semble plus intéresser le producteur que le consommateur]]

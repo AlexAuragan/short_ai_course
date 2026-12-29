@@ -1,1 +1,0 @@
-# Dans les moeurs, l'IA semble plus intéressé le "producteur" que consommateur, i.e. personne ne veut voir d'images générées par IA, à part ceux qui en créé. De plus, les créateurs IA ne citent jamais d'autres créateurs IA comme source d'inspirations, mais de vrais artistes.

@@ -22,12 +22,11 @@ II. Entrainement, fine-tuning et tour par tour
 
 III. Les limites spécifiques à l'approche par apprentissage
     a. La définition de ce qu'est une "bonne" IA est arbitraire: cf la Loss
-    b. Garbage in / garbage out + Petit passage anti-théorie du complot, c'est pas si souvent que les IA sont biaisées, même Grok est assez de gauche en fait. (cf le fine-tuning)
-    c. L'amplifications des préjugés de l'IA et l'effondrement des probabilités
-    d. L'autorégression et ses limites: Difficulté à planifier, obliger de verbaliser, ne peux pas revenir en arrière > une erreur est catastrophique, il ne peut pas se corriger
-    e. La tokénisation et ses limites: Impossibilité de compter le nombre de lettre ou de syllabes 
-    f. Le texte et ses limites: difficulté en prononciation, en schématisation 3D (ex de Yann Lecun qui est très bien sur le pole nord). Tentatives de world-model
-    g. Contexte, contexte, contexte. Les IA en manquent cruellement
+    b. L'amplifications des préjugés de l'IA et l'effondrement des probabilités
+    c. L'autorégression et ses limites: Difficulté à planifier, obliger de verbaliser, ne peux pas revenir en arrière > une erreur est catastrophique, il ne peut pas se corriger
+    d. La tokénisation et ses limites: Impossibilité de compter le nombre de lettre ou de syllabes 
+    e. Le texte et ses limites: difficulté en prononciation, en schématisation 3D (ex de Yann Lecun qui est très bien sur le pole nord). Tentatives de world-model
+    f. Contexte, contexte, contexte. Les IA en manquent cruellement
 
 Partie 2: L'IA au travail
 
