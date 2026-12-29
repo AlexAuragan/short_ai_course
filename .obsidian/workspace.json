@@ -29,7 +29,10 @@
               "state": {
                 "file": "presentation/presentation.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "presentation"
@@ -39,11 +42,11 @@
         "currentTab": 1
       },
       {
-        "id": "465a9767a9b9368d",
+        "id": "a73fc50d6412c48d",
         "type": "tabs",
         "children": [
           {
-            "id": "89b46cbb2b87a9ee",
+            "id": "b8d544c8ab1a6d11",
             "type": "leaf",
             "state": {
               "type": "reveal-preview-view",
@@ -220,7 +223,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "89b46cbb2b87a9ee",
+  "active": "1ec2e270c1e1e045",
   "lastOpenFiles": [
     "presentation/07f - Contexte, contexte, contexte.md",
     "presentation/13b - Pas de grosse disruption dans le software.md",
